@@ -133,3 +133,4 @@ If `.Values.statefulset.dind.rootless: true` is set, then the following will be 
 | `global.imageRegistry`    | global image registry override     | `""`  |
 | `global.imagePullSecrets` | global image registry pull secrets | `[]`  |
 | `global.storageClass`     | global storage class override      | `""`  |
+# gitea-helm-actions
